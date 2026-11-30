@@ -273,5 +273,5 @@ HawkCatcher.init({
 
 ## License
 
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+This project is licensed under the **MIT**.
 See the [LICENSE](./LICENSE) file for the full text.
